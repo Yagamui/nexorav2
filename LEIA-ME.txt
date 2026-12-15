@@ -1,0 +1,3 @@
+NEXORA V2.0
+Extraia o ZIP e abra index.html. Para atualizar GitHub Pages, faça backup da versão anterior, envie index.html, style.css e script.js à raiz do repositório e confirme o commit. Aguarde a publicação em Actions.
+Catálogo manual: 14 CPUs e 16 GPUs. Especificações nominais de referência, não verificadas externamente nesta versão. Preços fictícios ilustrativos, não cotações. Montador seleciona por alocação de orçamento, não por FPS. Confirme compatibilidade específica e fonte antes de comprar. IA e loja são áreas informativas, sem integração. Nenhuma API, conta ou pagamento.
